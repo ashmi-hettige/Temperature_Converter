@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34723.18
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Temperature_Converter", "Temperature_Converter\Temperature_Converter.csproj", "{5B554EA1-14D5-48C3-8712-275E7553DF05}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5B554EA1-14D5-48C3-8712-275E7553DF05}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5B554EA1-14D5-48C3-8712-275E7553DF05}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5B554EA1-14D5-48C3-8712-275E7553DF05}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5B554EA1-14D5-48C3-8712-275E7553DF05}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B7B3819F-8200-4EC2-8B8C-10410CB4D4D7}
+	EndGlobalSection
+EndGlobal
